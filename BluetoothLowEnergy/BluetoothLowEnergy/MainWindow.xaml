@@ -1,0 +1,23 @@
+<Window
+    x:Class="BluetoothLowEnergy.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:BluetoothLowEnergy"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Title="BluetoothLowEnergy">
+
+    <Window.SystemBackdrop>
+        <MicaBackdrop />
+    </Window.SystemBackdrop>
+
+    <Grid>
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Width="400" Spacing="16">
+            <Button x:Name="ScanButton" Content="Scan for BLE Devices" Click="ScanButton_Click" Height="40"/>
+            <ListBox x:Name="DevicesList" Height="200" SelectionChanged="DevicesList_SelectionChanged"/>
+            <Button x:Name="ConnectButton" Content="Connect" Click="ConnectButton_Click" Height="40" IsEnabled="False"/>
+            <TextBlock x:Name="StatusText" Text="Status: Ready" Margin="0,10,0,0"/>
+        </StackPanel>
+    </Grid>
+</Window>
